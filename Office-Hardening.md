@@ -6,7 +6,7 @@ Here you can find relevant guidance for scripts located within the Office Harden
 
 Feel free to message me or open issues should you run into problems or need a hand with anything.
 
-Relevant registry keys affected by each script can be found here:
+Descriptions for relevant registry keys affected by each script can be found here:
 [Office_Hardening_Registry-keys.pdf](https://github.com/0Chris-M/Scripts/files/10304891/Office_Hardening_Registry-keys.pdf)
 
 
